@@ -1,0 +1,132 @@
+header{
+    background-color: #ffffff;
+    background-image: url(background_header.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 720px;
+    max-height: 800px;
+    height: 100vh;
+    
+}
+.nav-links{
+    color: #000000;
+    text-decoration: none;
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    position: absolute;
+    top: 30px;
+    right: 26px;
+    display: flex;
+    gap: 20px; 
+}
+body{
+    min-width: 1100px;
+    max-width: 1600px;
+    margin: 0 auto;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 20px; 
+    color: #000000;
+}
+.logo{
+    position: relative;
+    top: 30px;
+    left: 30px;
+    height: 39px;
+    width: 105px;
+}
+.line{
+    display: block;
+}
+.span-accent{
+    color: #FF976B;
+    font-style: italic;
+    
+
+}
+.header-info{
+padding-left: 80px;
+display: flex;
+flex-direction: column;
+
+
+}
+.header-title{
+    position: absolute;
+    left: 80px;
+    top: 183px;
+    max-width: 709px;
+
+
+}
+.first{
+    font-family: "Noto Serif";
+    font-style: italic;
+    font-weight: normal;
+    font-size: 58px;
+    line-height: 72px;
+    color: #FF976B;
+}
+.second{
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 72px;
+    letter-spacing: -1px;
+}
+
+
+.header-image{
+    position: absolute;
+    top: 124px;
+    right: 5px;
+    height: 568px;
+    width: 646px;
+
+}
+.header-description{
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: normal;
+    font-size: 20px;
+    line-height: 30px;
+    position: absolute;
+    max-width: 683px;
+    top: 362px;
+    left: 80px;
+    
+    
+    
+}
+
+.header-hours{
+    color: #6f6f6f;
+    text-decoration: none;
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    position: absolute;
+    display: flex;
+    gap: 5px;
+    bottom: 40px;
+    left: 80px;
+    flex-direction: column;
+
+}
+.header-address{
+    position: absolute;
+    bottom: 40px;
+    right: 80px;  
+}
+.info-text{
+    margin-top: 0;
+    margin-bottom: 0;    
+}
