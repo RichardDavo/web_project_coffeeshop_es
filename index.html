@@ -59,9 +59,54 @@
       </div>
     </header>
     <main class="content">
-      <section>
-        <h2>Reservar una mesa</h2>
-      </section>
+      <div class="form-container">
+        <img
+          class="image"
+          src="../images/background_reservation.svg"
+          alt="fondo de imagen"
+        />
+        <h2 class="form-container-title">Reserva tu mesa</h2>
+
+        <form class="form" action="#" method="post">
+          <label class="form__label" for="nombre">Nombre *</label>
+          <input
+            class="form__input"
+            type="text"
+            id="nombre"
+            placeholder="Nombre"
+            minlength="3"
+            maxlength="50"
+            required
+          />
+
+          <label class="form__label" for="numero de comensales"
+            >Número de comensales *</label
+          >
+          <input
+            class="form__input"
+            type="number"
+            id="nombre"
+            placeholder="1-8"
+            min="1"
+            max="8"
+            required
+          />
+
+          <label class="form__label" for="fecha y hora">Fecha y hora *</label>
+          <input class="form__input" type="date" id="fecha y hora" required />
+
+          <label for="correo electronico">Tu correo electrónico *</label>
+          <input
+            class="form__input"
+            type="text"
+            id="nombre"
+            placeholder="Nombre"
+            minlength="3"
+            maxlength="50"
+            required
+          />
+        </form>
+      </div>
     </main>
     <footer class="footer"></footer>
   </body>
