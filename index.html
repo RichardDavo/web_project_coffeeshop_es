@@ -59,7 +59,6 @@
       </div>
     </header>
 
-
     <main>
       <div class="form-container">
         <h2 class="form-container-title">Reservar una mesa</h2>
@@ -95,16 +94,55 @@
           <label for="correo electronico">Tu correo electrónico *</label>
           <input
             class="form__input"
-            type="text"
-            id="nombre"
-            placeholder="Nombre"
+            type="email"
+            id="correo electronico"
+            placeholder="email@email.com"
             minlength="3"
             maxlength="50"
             required
           />
+          <button type="submit" class="form__button">Reservar una mesa</button>
+          <label class="form__label__checkbox" for="terminos y condiciones">
+            <input type="checkbox" id="terminos" name="terminos" required />
+            Acepto los términos y condiciones
+          </label>
         </form>
       </div>
     </main>
-    <footer class="footer"></footer>
+
+    <footer class="footer">
+      <div class="footer__circle"></div>
+      <div class="footer__logo-container">
+        <img
+          class="footer-logo"
+          src="../images/logo_coffeeshop_light.svg"
+          alt="logo cafeteria"
+        />
+        <p class="footer-copy">© 2026 Richard Mancheno</p>
+      </div>
+      <div>
+        <h3 class="social-media">Redes sociales</h3>
+        <ul class="social-media-list">
+          <li class="redes">
+            <a href="#"
+              ><img
+                src="../images/facebook_white.svg"
+                alt="Facebook"
+                class="social-icon"
+              />Facebook</a
+            >
+          </li>
+          <li class="redes">
+            <a href="#"
+              ><img
+                src="../images/instagram_white.svg"
+                alt="Instagram"
+                class="social-icon"
+              />Instagram</a
+            >
+          </li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>

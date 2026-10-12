@@ -121,7 +121,8 @@ body {
 .form {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  width: 100%;
+  max-width: 385px;
 }
 .form-container {
   background: #ffd6c5 url(../images/background_reservation.svg);
@@ -129,6 +130,10 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .form-container-title {
@@ -137,8 +142,8 @@ body {
   font-weight: 500;
   font-size: 44px;
   line-height: 52px;
-  top: 100px;
-  height: 80px;
+  margin-top: 0;
+  margin-bottom: 80px;
   text-align: center;
 }
 
@@ -148,6 +153,8 @@ body {
   font-weight: normal;
   font-size: 20px;
   line-height: 30px;
+  margin-bottom: 8px;
+  margin-top: 0;
 }
 
 .form__input {
@@ -156,7 +163,135 @@ body {
   font-weight: 500;
   font-size: 16px;
   line-height: 20px;
-  flex-direction: column;
   max-width: 385px;
+  box-sizing: border-box;
+  margin-bottom: 32px;
+  height: 60px;
+  border-radius: 4px;
+}
+
+.form__button {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  max-width: 385px;
+  height: 60px;
+  margin-bottom: 32px;
+  border-radius: 4px;
+  background: #e96e3a;
+}
+
+.form__label__checkbox {
+  border-radius: 2px;
+  height: 20px;
   display: flex;
+  gap: 12px;
+}
+.footer {
+  background: #d35722;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  box-sizing: border-box;
+  padding: 60px 80px;
+  overflow: hidden;
+  position: relative;
+}
+.footer__circle {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: #e96e3a;
+  top: -128px;
+  left: -44px;
+  z-index: 1;
+}
+.footer__logo-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.footer-logo {
+  height: 39px;
+  width: 105px;
+  margin-bottom: 40px;
+}
+
+.footer-copy {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  margin: 0;
+}
+.social-media {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+}
+
+.social-media-list {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  padding: 0;
+  margin: 0;
+  gap: 16px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+.redes {
+  color: #ffffff;
+}
+.footer div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.redes a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.redes a:hover {
+  color: #ffd6c5;
+}
+.social-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.nav-links a {
+  transition: color 0.3s ease;
+}
+.nav-links a:hover {
+  color: #ff976b;
+}
+.form__button {
+  transition: opacity 0.3s ease;
+}
+.form__button:hover {
+  opacity: 0.7;
 }
